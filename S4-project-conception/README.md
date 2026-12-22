@@ -32,7 +32,7 @@ This sequence handles both standard and project-specific products in a **single 
 
 ## Step-by-Step Flow
 1. **Identify Need & Get Definitions *(Violet)*:** `Des` identifies the need for a product (aligning concept with `Own`, `Cont`, `PM`) and fetches official product templates from `DD`.
-2. **Explore Market & DPP Options *(Blue)*:** `Cat` serves up product options to `Des`, `Eng1` returns matching GTIN DPP lists (`EN 18222` / `prEN 18239`), and `MDM` provides variant/fit reference data if needed.
+2. **Explore Market & DPP Options *(Blue)*:** `Cat` serves up product options to `Des`, `Eng1` returns matching GTIN DPP lists (`EN 18222` / `EN 18239`), and `MDM` provides variant/fit reference data if needed.
 3. **Specify Performance & Project Requirements *(Amber)*:** `Des` (with `Cont`) saves the **Project Level Information Requirement(s) (`LOIN`)** in `FM` and shares generic/performance requirements (`GMN`) with `PM` to confirm product alignment.
 4. **Update Design Model *(Emerald Green)*:** `Des` updates `1 or X` instances in `Auth` (the BIM model), linking the building objects to the validated `GTIN` DPP references in `Eng1`.
 
@@ -42,7 +42,7 @@ This sequence handles both standard and project-specific products in a **single 
 * **CIRPASS-2 D4.1** (Decentralized DPP architecture)
 * **CEN/CLC EN 18222** (APIs for DPP lifecycle management & searchability)
 * **CEN/CLC EN 18223** (System interoperability between BIM tools and DPP systems)
-* **prEN 18239** (Access rights, security, and business confidentiality)
+* **CEN/CLC EN 18239** (Access rights, security, and business confidentiality)
 * **Peppol BIS Catalogue** & **LOIN / CPR / DoPC** (Construction specification & data templates)
 
 ---

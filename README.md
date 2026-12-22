@@ -102,9 +102,9 @@ Every sequence diagram declares the full ecosystem split into two groups (**`STA
 | **CEN/CLC EN 18222** | APIs for DPP lifecycle management and searchability | S3–S9 |
 | **CEN/CLC EN 18223** | System interoperability across BIM, PIM, DBL, catalogs, and DPP resolvers | S3–S4, S6, S8–S9 |
 | **CEN/CLC EN 18216** | Data exchange protocols (**Peppol BIS** EDI: Catalogue, Order, DESADV, Invoice) | S3, S5–S6, S9 |
-| **prEN 18221** | Long-term data storage, archiving, and persistence | S6–S9 |
-| **prEN 18239** | Access rights management, Business Wallet security, and business confidentiality | S3–S9 |
-| **prEN 18246** | Data authentication, reliability, and integrity | S3, S5–S9 |
+| **CEN/CLC EN 18221** | Long-term data storage, archiving, and persistence | S6–S9 |
+| **CEN/CLC EN 18239** | Access rights management, Business Wallet security, and business confidentiality | S3–S9 |
+| **CEN/CLC EN 18246** | Data authentication, reliability, and integrity | S3, S5–S9 |
 
 ---
 

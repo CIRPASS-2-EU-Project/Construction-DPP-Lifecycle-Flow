@@ -19,7 +19,7 @@ At handover, all installed products—whether standard or custom-made—go throu
 * **`Own` (Owner):** Validates information delivery, takes over DPP access rights, retrieves PIM asset lists & class requirements, and updates the permanent Asset Records (`DBL`).
 * **`Auth` (Design Authoring Tool / PIM):** Provides GTIN position lists and the final Asset List with linked DPP URIs.
 * **`Track` (Installation Tracking System):** Supplies the consolidated as-built construction package and compliance/permit records.
-* **`Eng1` & `Eng2` (DPP Info Systems):** Store finalized `sGTIN` building positions (`Eng2`), transfer Owner access rights (`prEN 18239`), verify integrity (`prEN 18246`), and provide governed GTIN data (`Eng1`).
+* **`Eng1` & `Eng2` (DPP Info Systems):** Store finalized `sGTIN` building positions (`Eng2`), transfer Owner access rights (`EN 18239`), verify integrity (`EN 18246`), and provide governed GTIN data (`Eng1`).
 * **`FM` (Facility Management / DBL):** Supplies class Information Requirements (`LOIN`) and archives updated Asset Records (`Product Digital Twin`).
 
 *(All 7 UMB stakeholders and 11 tools are declared in the diagram to keep every phase visually aligned.)*
@@ -27,19 +27,19 @@ At handover, all installed products—whether standard or custom-made—go throu
 ---
 
 ## Step-by-Step Flow
-1. **Sync Positions & Update sGTIN DPP *(Violet)*:** `Cont` fetches GTIN positions from `Auth`, syncs the possible positions / `sGTIN` list with `Des`, and updates each `sGTIN` DPP in `Eng2` with its finalized building position (`EN 18222` / `prEN 18221`).
-2. **Formal Handover & Validation *(Blue)*:** `Cont` pulls the as-built package and authority/permit documentation from `Track` and delivers it to `Own`. `Own` verifies DPP integrity (`prEN 18246`), activates Owner access rights (`prEN 18239`), and validates information delivery.
+1. **Sync Positions & Update sGTIN DPP *(Violet)*:** `Cont` fetches GTIN positions from `Auth`, syncs the possible positions / `sGTIN` list with `Des`, and updates each `sGTIN` DPP in `Eng2` with its finalized building position (`EN 18222` / `EN 18221`).
+2. **Formal Handover & Validation *(Blue)*:** `Cont` pulls the as-built package and authority/permit documentation from `Track` and delivers it to `Own`. `Own` verifies DPP integrity (`EN 18246`), activates Owner access rights (`EN 18239`), and validates information delivery.
 3. **Fetch Asset List & Requirements *(Amber)*:** `Own` fetches the Asset List with DPP links from `Auth` (PIM) and retrieves the Information Requirements (`LOIN`) for each product class from `FM`.
-4. **Update Digital Building Logbook *(Emerald Green)*:** `Own` pulls governed product data (`Eng1`) and updates the Asset Records in `FM` (`DPP in DBL — Product Digital Twin`) for long-term persistence (`prEN 18221`).
+4. **Update Digital Building Logbook *(Emerald Green)*:** `Own` pulls governed product data (`Eng1`) and updates the Asset Records in `FM` (`DPP in DBL — Product Digital Twin`) for long-term persistence (`EN 18221`).
 
 ---
 
 ## Standards Used
 * **CIRPASS-2 D4.1** (Decentralized DPP lifecycle & Digital Building Logbook integration)
 * **CEN/CLC EN 18222** (APIs for DPP lifecycle management & searchability)
-* **prEN 18221** (Data storage, long-term archiving & persistence)
-* **prEN 18239** (Access rights management, security & business confidentiality)
-* **prEN 18246** (Data authentication, reliability & integrity)
+* **CEN/CLC EN 18221** (Data storage, long-term archiving & persistence)
+* **CEN/CLC EN 18239** (Access rights management, security & business confidentiality)
+* **CEN/CLC EN 18246** (Data authentication, reliability & integrity)
 
 ---
 

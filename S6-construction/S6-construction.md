@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Persistence: prEN 18221 | Interop: EN 18223<br/>IDs & Carriers: EN 18219 (Instance IDs), EN 18220 (QR) | Security & Integrity: prEN 18239, prEN 18246
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Persistence: EN 18221 | Interop: EN 18223<br/>IDs & Carriers: EN 18219 (Instance IDs), EN 18220 (QR) | Security & Integrity: EN 18239, EN 18246
 
     Note over PM,Cat: PRE-CONDITIONS (S6)<br/>BIM_PIM (Auth): Project instances updated with product specs & GTIN links (S4)<br/>Asset_Records (FM) & Site_Delivery (Track): Physical sGTIN goods delivered on site, verified & logged (S5)
 
@@ -37,7 +37,7 @@ sequenceDiagram
         Auth-->>-Cont: Asset / Instance List Returned
 
         Cont->>+Track: Provide List of Instances & Installation Dates
-        Track->>+Eng1: FETCH DPP for Corresponding Products (GTIN Level - EN 18222 / prEN 18239)
+        Track->>+Eng1: FETCH DPP for Corresponding Products (GTIN Level - EN 18222 / EN 18239)
         Eng1-->>-Track: Linked GTIN DPP Requirements Returned
         Track-->>-Cont: Display Details of Product Requirements from Linked DPP
     end
@@ -49,7 +49,7 @@ sequenceDiagram
         Track->>+Eng2: FETCH DPP for Corresponding Scanned Product (sGTIN Level)
         Eng2-->>-Track: Item-Level DPP & Inherited Properties Returned
 
-        Track->>+Eng2: RECORD Installation Event & Spatial Coupling (sGTIN + GLN - prEN 18221 / prEN 18246)
+        Track->>+Eng2: RECORD Installation Event & Spatial Coupling (sGTIN + GLN - EN 18221 / EN 18246)
         Eng2-->>-Track: Item DPP Updated with Install Info & Location
 
         Track->>+FM: CONNECT Asset Model (DBL) with Item DPP (sGTIN) & Record Installation Event

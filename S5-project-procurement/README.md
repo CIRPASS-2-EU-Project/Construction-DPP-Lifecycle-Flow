@@ -43,7 +43,7 @@ This workflow handles all project purchases in **one continuous sequence**:
 * **CEN/CLC EN 18216** (Data exchange protocols — Peppol BIS EDI)
 * **CEN/CLC EN 18219** (Unique identifiers — `GTIN`, `sGTIN`)
 * **CEN/CLC EN 18222** (APIs for DPP lifecycle & searchability)
-* **prEN 18239 & prEN 18246** (Access rights, security, data authentication & integrity)
+* **CEN/CLC EN 18239 & EN 18246** (Access rights, security, data authentication & integrity)
 
 ---
 

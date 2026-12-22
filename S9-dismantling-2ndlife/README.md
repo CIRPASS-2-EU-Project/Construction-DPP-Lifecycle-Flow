@@ -40,7 +40,7 @@ All dismantled products follow **one unified end-of-life and circularity flow**:
 * **CIRPASS-2 D4.1** (Circular DPP lifecycle & re-issuance architecture)
 * **CEN/CLC EN 18216, EN 18219 & EN 18220** (Exchange protocols, new unique IDs & QR Data Carriers)
 * **CEN/CLC EN 18222 & EN 18223** (APIs, searchability & system interoperability)
-* **prEN 18221, prEN 18239 & prEN 18246** (Persistence, access rights & integrity of requalified data)
+* **CEN/CLC EN 18221, EN 18239 & EN 18246** (Persistence, access rights & integrity of requalified data)
 
 ---
 

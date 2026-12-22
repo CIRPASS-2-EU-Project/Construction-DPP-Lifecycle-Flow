@@ -38,7 +38,7 @@ Whether a product was supplied from stock or custom-made for the project, on-sit
 * **CIRPASS-2 D4.1** (Decentralized DPP architecture & Digital Twin / DBL integration)
 * **CEN/CLC EN 18219 & EN 18220** (Unique instance IDs `sGTIN` / `GLN` & QR Code Data Carriers)
 * **CEN/CLC EN 18222 & EN 18223** (APIs & interoperability across `Track`, `Auth`, `FM`, and `Eng1`/`Eng2`)
-* **prEN 18221, prEN 18239 & prEN 18246** (Long-term persistence, access rights, authentication & integrity)
+* **CEN/CLC EN 18221, EN 18239 & EN 18246** (Long-term persistence, access rights, authentication & integrity)
 
 ---
 

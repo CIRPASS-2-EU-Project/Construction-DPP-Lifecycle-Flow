@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Interop: EN 18223<br/>Access Rights & Confidentiality: prEN 18239 | EDI Catalogue: Peppol BIS Catalogue
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Interop: EN 18223<br/>Access Rights & Confidentiality: EN 18239 | EDI Catalogue: Peppol BIS Catalogue
 
     Note over PM,Cat: PRE-CONDITIONS (S4)<br/>Product Dictionary: Semantic templates (Identifiers, hEN / CPR / DoPC, National & Owner properties) exist in DD<br/>Market & Project Context: Construction project initiated (Des, Own, Cont), GTIN DPPs available in Eng1 / Cat or ready for GMN specification
 
@@ -44,7 +44,7 @@ sequenceDiagram
         Des->>+Cat: Browse Catalog & Request Product Options (Peppol BIS Catalogue)
         Cat-->>-Des: Serve up Product Information to Designer
 
-        Des->>+Eng1: FETCH DPP List Based on Required Specification (EN 18222 / prEN 18239)
+        Des->>+Eng1: FETCH DPP List Based on Required Specification (EN 18222 / EN 18239)
         Eng1-->>-Des: Matching GTIN DPP List Returned
 
         Des->>+MDM: Request Reference / Variant Config & Product Fit (if needed)

@@ -29,7 +29,7 @@ During operation and maintenance, all installed assets—whether originally stan
 1. **Scan QR Code & Access DPP *(Blue)*:** `Own` scans the QR code on an installed product, locates the asset in `FM` (DBL), and fetches the authenticated item DPP (`Eng2`) along with inherited maintenance baseline data (`Eng1`).
 2. **Check Spare Parts & Upgrades *(Amber)*:** `Own` follows the DPP link to `Cat` to check manufacturer offerings for compatible spare parts, upgrades, and manuals *(and optionally orders parts from `PM` via `ERP`)*.
 3. **Record Maintenance & Changes *(Emerald Green)*:** `Own` records every maintenance action, repair, or part replacement in both the item DPP (`Eng2`) and the Asset Record (`FM` / DBL).
-4. **Validate & Archive *(Indigo)*:** `Own` validates information delivery and verifies synchronization between `FM` (DBL) and `Eng2` for long-term persistence (`prEN 18221`).
+4. **Validate & Archive *(Indigo)*:** `Own` validates information delivery and verifies synchronization between `FM` (DBL) and `Eng2` for long-term persistence (`EN 18221`).
 
 ---
 
@@ -37,8 +37,8 @@ During operation and maintenance, all installed assets—whether originally stan
 * **CIRPASS-2 D4.1** (Decentralized DPP lifecycle updates & DBL integration)
 * **CEN/CLC EN 18222** (APIs for DPP lifecycle management & searchability)
 * **CEN/CLC EN 18223** (System interoperability between `FM`, `Cat`, and DPP systems)
-* **prEN 18221** (Data storage, archiving & long-term persistence)
-* **prEN 18239** (Access rights management, security & business confidentiality)
+* **CEN/CLC EN 18221** (Data storage, archiving & long-term persistence)
+* **CEN/CLC EN 18239** (Access rights management, security & business confidentiality)
 
 ---
 

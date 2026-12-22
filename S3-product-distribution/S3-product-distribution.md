@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | Interop & APIs: EN 18222, EN 18223, EN 18216 (EDI/Peppol)<br/>Security & Auth: prEN 18239, prEN 18246 (Business Wallet) | Data Carriers: EN 18220
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | Interop & APIs: EN 18222, EN 18223, EN 18216 (EDI/Peppol)<br/>Security & Auth: EN 18239, EN 18246 (Business Wallet) | Data Carriers: EN 18220
 
     Note over PM,Cat: PRE-CONDITIONS (S3)<br/>Product Model: GTIN baseline anchored in Eng1 (S1) & Cat updated<br/>Production: Batch & sGTIN items anchored in Eng2 with QR Codes (S2, or triggered upon order)
 
@@ -38,7 +38,7 @@ sequenceDiagram
 
         opt If Private DPP Info Needed (AUTH - Business Wallet)
             DS->>+Eng1: FETCH Private Info from DPP (GTIN) under AUTH
-            Note right of Eng1: prEN 18239 / prEN 18246:<br/>Access Rights & Business Confidentiality
+            Note right of Eng1: EN 18239 / EN 18246:<br/>Access Rights & Business Confidentiality
             Eng1-->>-DS: Authenticated Private DPP Data Returned
         end
 

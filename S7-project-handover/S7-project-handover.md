@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Persistence: prEN 18221<br/>Access Rights & Security: prEN 18239 | Authentication & Integrity: prEN 18246
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Persistence: EN 18221<br/>Access Rights & Security: EN 18239 | Authentication & Integrity: EN 18246
 
     Note over PM,Cat: PRE-CONDITIONS (S7)<br/>Spatial_Coupling: Physical sGTIN linked to building Location ID (GLN) in Eng2 & FM (S6)<br/>PIM_BIM (Auth) & DBL (FM): As-built elements & consolidated Asset Model ready for Handover (S6)
 
@@ -39,18 +39,18 @@ sequenceDiagram
         Cont->>+Des: SYNC Possible Positions / Possible DPP (sGTIN List)
         Des-->>-Cont: Position & Instance Mapping Confirmed
 
-        Cont->>+Eng2: UPDATE List of Possible Positions to Each DPP sGTIN (EN 18222 / prEN 18221)
+        Cont->>+Eng2: UPDATE List of Possible Positions to Each DPP sGTIN (EN 18222 / EN 18221)
         Eng2-->>-Cont: sGTIN Position Mapping Persisted
     end
 
     rect rgba(37, 99, 235, 0.14)
         Note right of Cont: STEP 2: FORMAL HANDOVER, AUTHORITY DOCS & VALIDATION
         Note over Cont,Own: FUNCTION: Handover Consolidated Asset Data, Permit Docs & Validate Information Delivery
-        Cont->>+Track: Retrieve As-Built Handover Package & Authority / Permit Docs (prEN 18246)
+        Cont->>+Track: Retrieve As-Built Handover Package & Authority / Permit Docs (EN 18246)
         Track-->>-Cont: Consolidated Handover Package Ready
 
         Cont->>+Own: Project Handover (Asset Model + Product Verification & Authority Docs)
-        Own->>+Eng2: Verify DPP Integrity & Transfer Owner Access Rights (prEN 18239)
+        Own->>+Eng2: Verify DPP Integrity & Transfer Owner Access Rights (EN 18239)
         Eng2-->>-Own: Access Rights & DPP Integrity Confirmed
         Own-->>-Cont: Information Delivery Validated & Handover Accepted
     end
@@ -71,10 +71,10 @@ sequenceDiagram
         Own->>+Eng1: FETCH Validated Model / Product Data (EN 18222)
         Eng1-->>-Own: Governed Product Data Returned
 
-        Own->>+FM: UPDATE Asset Records with New Product Data (DPP in DBL - prEN 18221)
+        Own->>+FM: UPDATE Asset Records with New Product Data (DPP in DBL - EN 18221)
         FM-->>-Own: Asset Records Updated & Archived (Ready for Operation & Maintenance)
     end
 
-    Note over PM,Cat: POST-CONDITIONS (S7)<br/>sGTIN_Positions (Eng2): Final building positions synced & persisted per sGTIN<br/>Ownership & Authority Compliance: Handover validated, owner access rights active (prEN 18239), permit docs verified<br/>DBL_Asset_Model (FM): Asset records updated with full product & DPP data (Product Digital Twin)<br/>Next Phase (S8): Building ready for Operation & Maintenance (FM / Tandem)
+    Note over PM,Cat: POST-CONDITIONS (S7)<br/>sGTIN_Positions (Eng2): Final building positions synced & persisted per sGTIN<br/>Ownership & Authority Compliance: Handover validated, owner access rights active (EN 18239), permit docs verified<br/>DBL_Asset_Model (FM): Asset records updated with full product & DPP data (Product Digital Twin)<br/>Next Phase (S8): Building ready for Operation & Maintenance (FM / Tandem)
 
 ```

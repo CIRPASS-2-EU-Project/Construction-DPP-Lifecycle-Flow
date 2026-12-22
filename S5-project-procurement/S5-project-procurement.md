@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Unique IDs: EN 18219<br/>Security & Integrity: prEN 18239, prEN 18246 | Data Exchange (EDI/Peppol): EN 18216
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Unique IDs: EN 18219<br/>Security & Integrity: EN 18239, EN 18246 | Data Exchange (EDI/Peppol): EN 18216
 
     Note over PM,Cat: PRE-CONDITIONS (S5)<br/>BIM_Model (Auth): 1 or X project instance(s) updated with product specs & DPP links (S4)<br/>Product_DPPs: GTIN DPPs anchored in Eng1 (S1) and sGTIN items ready in Eng2 or triggered on order (S2 / S3)
 
@@ -39,7 +39,7 @@ sequenceDiagram
         Cont->>+FM: CREATE Asset Records
         FM-->>-Cont: Asset Records Created
 
-        Cont->>+Eng1: READ DPP Records (EN 18222 / prEN 18239)
+        Cont->>+Eng1: READ DPP Records (EN 18222 / EN 18239)
         Eng1->>+FM: Link DPP (GTIN Level) to Asset Records
         FM-->>-Eng1: GTIN Link Confirmed
         Eng1-->>-Cont: DPP Records Returned
@@ -86,7 +86,7 @@ sequenceDiagram
     rect rgba(79, 70, 229, 0.15)
         Note right of Cont: STEP 4: SITE RECEIPT, DPP VERIFICATION & ASSET MODEL UPDATE
         Note over Cont: FUNCTION: Receive Goods, Verify DPP Conformity & Update Asset Model
-        Cont->>+Eng1: FETCH List of DPP (GTIN Level) & Verify Integrity (prEN 18246)
+        Cont->>+Eng1: FETCH List of DPP (GTIN Level) & Verify Integrity (EN 18246)
         Eng1-->>-Cont: GTIN DPP Conformity Baseline Returned
 
         Cont->>+Track: Log Site Receipt & Verify Delivered sGTIN Items

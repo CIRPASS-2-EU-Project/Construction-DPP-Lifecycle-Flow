@@ -26,7 +26,7 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: GLOBAL COMPLIANCE CONTEXT (CIRPASS-2 D4.1)<br/>IDs & Carriers: EN 18219, EN 18220 | APIs, Interop & EDI: EN 18222, EN 18223, EN 18216<br/>Security, Persistence & Integrity: prEN 18239, prEN 18221, prEN 18246
+    Note over DD,Cat: GLOBAL COMPLIANCE CONTEXT (CIRPASS-2 D4.1)<br/>IDs & Carriers: EN 18219, EN 18220 | APIs, Interop & EDI: EN 18222, EN 18223, EN 18216<br/>Security, Persistence & Integrity: EN 18239, EN 18221, EN 18246
 
     Note over PM,Cat: INITIAL PRE-CONDITIONS<br/>Data Dictionary: Product semantic templates (ETIM, bSDD, CPR / DoPC) available in DD<br/>Lifecycle State: Ready to initiate Product Flow & Project Flow
 

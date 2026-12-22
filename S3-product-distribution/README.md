@@ -46,7 +46,7 @@ When a product is **Make-to-Stock** (sold off-the-shelf through a Distributor), 
 * **CEN/CLC EN 18216** (Data exchange protocols — Peppol BIS EDI)
 * **CEN/CLC EN 18220** (QR Code Data Carriers scanned on receipt)
 * **CEN/CLC EN 18222 & EN 18223** (APIs & system interoperability)
-* **prEN 18239 & prEN 18246** (Access rights, Business Wallet authentication & data integrity)
+* **CEN/CLC EN 18239 & EN 18246** (Access rights, Business Wallet authentication & data integrity)
 
 ---
 

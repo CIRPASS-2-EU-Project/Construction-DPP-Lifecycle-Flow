@@ -26,9 +26,9 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Interop: EN 18223<br/>Access Rights & Security: prEN 18239 | Storage & Persistence: prEN 18221
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs & Search: EN 18222 | Interop: EN 18223<br/>Access Rights & Security: EN 18239 | Storage & Persistence: EN 18221
 
-    Note over PM,Cat: PRE-CONDITIONS (S8)<br/>DBL_Asset_Model (FM): Handover completed, Asset records updated with product & DPP data (S7)<br/>sGTIN_DPP (Eng2) & Ownership: Building positions persisted, Owner access rights active (prEN 18239)
+    Note over PM,Cat: PRE-CONDITIONS (S8)<br/>DBL_Asset_Model (FM): Handover completed, Asset records updated with product & DPP data (S7)<br/>sGTIN_DPP (Eng2) & Ownership: Building positions persisted, Owner access rights active (EN 18239)
 
     rect rgba(37, 99, 235, 0.14)
         Note right of Own: STEP 1: SCAN QR CODE & ACCESS DPP / DIGITAL TWIN
@@ -36,7 +36,7 @@ sequenceDiagram
         Own->>+FM: Locate Asset in DBL (Product Digital Twin) & Check Service History
         FM-->>-Own: Asset Record & Linked sGTIN URI Returned
 
-        Own->>+Eng2: FETCH Item DPP & Maintenance Guidelines (EN 18222 / prEN 18239)
+        Own->>+Eng2: FETCH Item DPP & Maintenance Guidelines (EN 18222 / EN 18239)
         Eng2->>+Eng1: Inherit Model Specs & Maintenance Baseline (D4.1)
         Eng1-->>-Eng2: GTIN Maintenance Baseline Returned
         Eng2-->>-Own: Authenticated Item DPP & Lifecycle History Returned
@@ -59,7 +59,7 @@ sequenceDiagram
     rect rgba(5, 150, 105, 0.15)
         Note right of Own: STEP 3: RECORD MAINTENANCE & LIFECYCLE CHANGES
         Note over Own: FUNCTION: Record Maintenance / Changes to Product Throughout Lifecycle
-        Own->>+Eng2: UPDATE Item DPP (sGTIN) with Maintenance, Repair or Upgrade Event (prEN 18221)
+        Own->>+Eng2: UPDATE Item DPP (sGTIN) with Maintenance, Repair or Upgrade Event (EN 18221)
         Eng2-->>-Own: Lifecycle Event Persisted in Item DPP
 
         Own->>+FM: UPDATE Asset Record in DBL (Product Digital Twin) with Lifecycle Changes
@@ -69,12 +69,12 @@ sequenceDiagram
     rect rgba(79, 70, 229, 0.15)
         Note right of Own: STEP 4: VALIDATE INFORMATION DELIVERY & PERSISTENCE
         Note over Own,FM: FUNCTION: Validate Information Delivery & Sync DBL with Item DPP
-        Own->>+FM: Validate Information Completeness & Persistence Check (prEN 18221 / prEN 18239)
+        Own->>+FM: Validate Information Completeness & Persistence Check (EN 18221 / EN 18239)
         FM->>+Eng2: Verify Sync Between DBL Asset Record & Item DPP (EN 18223)
         Eng2-->>-FM: Operational DPP State Verified & Archived
         FM-->>-Own: Operational Digital Twin Validated (Ready for Next Cycle or End-of-Life)
     end
 
-    Note over PM,Cat: POST-CONDITIONS (S8)<br/>sGTIN_DPP (Eng2): Updated with all maintenance, repair, spare-part & upgrade events throughout lifecycle<br/>DBL_Asset_Model (FM): Synchronized Product Digital Twin archived with full operational history (prEN 18221)<br/>Next Phase (S9): Complete lifecycle traceability ready for End-of-Life & Reuse assessment (2LS)
+    Note over PM,Cat: POST-CONDITIONS (S8)<br/>sGTIN_DPP (Eng2): Updated with all maintenance, repair, spare-part & upgrade events throughout lifecycle<br/>DBL_Asset_Model (FM): Synchronized Product Digital Twin archived with full operational history (EN 18221)<br/>Next Phase (S9): Complete lifecycle traceability ready for End-of-Life & Reuse assessment (2LS)
 
 ```

@@ -26,9 +26,9 @@ sequenceDiagram
         participant Cat as Product Catalog System
     end
 
-    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Interop: EN 18223 | Exchange: EN 18216<br/>IDs & Carriers: EN 18219, EN 18220 | Security, Persistence & Integrity: prEN 18239, prEN 18221, prEN 18246
+    Note over DD,Cat: COMPLIANCE CONTEXT<br/>Architecture: CIRPASS-2 D4.1 | APIs: EN 18222 | Interop: EN 18223 | Exchange: EN 18216<br/>IDs & Carriers: EN 18219, EN 18220 | Security, Persistence & Integrity: EN 18239, EN 18221, EN 18246
 
-    Note over PM,Cat: PRE-CONDITIONS (S9)<br/>DBL_Asset_Model (FM) & PIM (Auth): Operational, maintenance & upgrade history recorded (S8)<br/>sGTIN_DPP (Eng2): Full lifecycle traceability & restricted substance records persisted (prEN 18221)
+    Note over PM,Cat: PRE-CONDITIONS (S9)<br/>DBL_Asset_Model (FM) & PIM (Auth): Operational, maintenance & upgrade history recorded (S8)<br/>sGTIN_DPP (Eng2): Full lifecycle traceability & restricted substance records persisted (EN 18221)
 
     rect rgba(5, 150, 105, 0.15)
         Note right of 2LS: PART 1: DISMANTLING - PRE-DEMOLITION AUDIT, SAFETY & SORTING
@@ -39,7 +39,7 @@ sequenceDiagram
         2LS->>+FM: FETCH Asset List & Records to Assess Demolition Safety Measures (EN 18222 / EN 18223)
         FM-->>-2LS: Safety & Material Records Returned
 
-        2LS->>+Eng2: FETCH Product DPPs (Check Restricted Substances & Integrity - prEN 18246 / EN 18219)
+        2LS->>+Eng2: FETCH Product DPPs (Check Restricted Substances & Integrity - EN 18246 / EN 18219)
         Eng2->>+Eng1: Resolve Inherited Substance & Model Baseline (D4.1)
         Eng1-->>-Eng2: Substance & Model Data Returned
         Eng2-->>-2LS: Item DPPs Returned
@@ -50,10 +50,10 @@ sequenceDiagram
     rect rgba(37, 99, 235, 0.14)
         Note right of 2LS: PART 2: 2ND LIFE - COLLECT HISTORY, REMANUFACTURE & REQUALIFY
         Note over 2LS: FUNCTION: Receive Product & DPP, Scan QR (EN 18220) & Perform Requalification
-        2LS->>+FM: FETCH Product Maintenance, Operation, Condition & Asset DPP Info (EN 18222 / prEN 18239)
+        2LS->>+FM: FETCH Product Maintenance, Operation, Condition & Asset DPP Info (EN 18222 / EN 18239)
         FM-->>-2LS: Operational & Maintenance Logbook History Returned
 
-        2LS->>+Eng2: FETCH Full Item Lifecycle Traceability (sGTIN - prEN 18246)
+        2LS->>+Eng2: FETCH Full Item Lifecycle Traceability (sGTIN - EN 18246)
         Eng2-->>-2LS: Lifecycle & Condition History Returned
 
         Note over 2LS: FUNCTION: Perform Remanufacturing / Requalification & Compile New Technical Data
@@ -68,7 +68,7 @@ sequenceDiagram
         Note over PM,2LS: FUNCTION: Issue New DPP (Model / Batch / Item) & Register DPPID / Product ID
         PM->>+DPPS: Trigger New 2nd Life DPP Issuance (Updated Technical, Performance & Traceability Data)
 
-        DPPS->>+Eng1: Issue a New DPP - Model Level (prEN 18221 / prEN 18239)
+        DPPS->>+Eng1: Issue a New DPP - Model Level (EN 18221 / EN 18239)
         Eng1-->>-DPPS: New Model DPP Anchored
 
         DPPS->>+Eng2: Issue a New DPP - Batch / Item Level (Linked to Prior Lifecycle & New QR - EN 18220)
